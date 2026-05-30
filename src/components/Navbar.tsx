@@ -17,7 +17,7 @@ const NAV_LINKS = [
 ]
 
 const RESUME_URL =
-  'https://drive.google.com/uc?export=download&id=1_TvlFt5cR4wT0BfC0vMhFx7M7sDDWuWX'
+  'https://drive.google.com/file/d/1YhPE0xQ4KMx24mSmkQPGhrFgvF2iHj42/view'
 
 export default function Navbar() {
   const { isScrolled } = useScrollPosition()

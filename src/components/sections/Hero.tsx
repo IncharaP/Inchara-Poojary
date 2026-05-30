@@ -134,7 +134,7 @@ export default function Hero() {
                 <Linkedin className="w-4 h-4 shrink-0" />
                 LinkedIn
               </a>
-              <a href="https://drive.google.com/uc?export=download&id=1_TvlFt5cR4wT0BfC0vMhFx7M7sDDWuWX" target="_blank" rel="noopener noreferrer"
+              <a href="https://drive.google.com/file/d/1YhPE0xQ4KMx24mSmkQPGhrFgvF2iHj42/view" target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm text-rose-500 dark:text-rose-400 hover:underline transition-colors">
                 <Download className="w-4 h-4 shrink-0" />
                 Resume
